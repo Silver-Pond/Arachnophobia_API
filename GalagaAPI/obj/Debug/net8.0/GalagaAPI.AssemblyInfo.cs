@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GalagaAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c5bb6958191e0e63371a3aa7a2aa6bd0f03cfdb5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c47237506c8a8aa54fafa05bc4928e7ec8cbe29c")]
 [assembly: System.Reflection.AssemblyProductAttribute("GalagaAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GalagaAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
